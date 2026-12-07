@@ -22,7 +22,8 @@ So: does moving the upscaler to that idle silicon give the GPU its budget back?
 > against baseline (95% CI −0.28% to +0.86%) and equivalent within ±1%
 > (TOST p = 0.015). The 2.6% cost does not hold up. The corrected benchmark,
 > a deterministic training notebook and an automatic checker are in
-> [`reproduce/`](reproduce/README.md).
+> [`reproduce/`](reproduce/README.md). Post-submission findings and the status
+> of the further-work list are in [`FURTHER_WORK.md`](FURTHER_WORK.md).
 
 ## Results
 
